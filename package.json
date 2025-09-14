@@ -1,0 +1,25 @@
+{
+  "name": "ganpat_hada",
+  "version": "1.0.3",
+  "description": "Ganpat Hada's resume via npx",
+  "bin": {
+    "ganpat_hada": "index.js",
+    "ganpathada": "index.js",
+    "GanpatHada": "index.js"
+  },
+  "keywords": [
+    "resume",
+    "cli",
+    "ganpat",
+    "ganpathada"
+  ],
+  "author": "Ganpat Hada <hadaganpat42@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.6.2",
+    "figlet": "^1.9.1",
+    "terminal-link": "^5.0.0"
+  }
+}
